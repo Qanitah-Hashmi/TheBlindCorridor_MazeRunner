@@ -35,9 +35,9 @@ No hand-holding. No hints. Just you and the maze.
 
 👤 Author
 
-Qanitah Hashmi
-Maryam Sindhu
-Maria Zeb
+1.Qanitah Hashmi
+2.Maryam Sindhu
+3.Maria Zeb
 
 => [GitHub](https://github.com/Qanitah-Hashmi)
 
