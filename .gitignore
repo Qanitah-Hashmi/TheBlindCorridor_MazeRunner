@@ -1,0 +1,29 @@
+# Visual Studio files
+.vs/
+*.sln.iml
+*.vcxproj.user
+
+# Build directories
+Debug/
+Release/
+x64/
+Win32/
+
+# Dependencies
+External/
+SFML-2.6.2/
+
+# Compiled files
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.vcxproj.FileListAbsolute.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
